@@ -3,30 +3,30 @@
     "key": "xyezy.com",
     "name": "星夜资源站",
     "api": "https://xyezy.com/api.php/provide/vod/",
-    "latency_ms": 1079
+    "latency_ms": 671
   },
   {
     "key": "naixxzy.com",
-    "name": "采集接口",
+    "name": "奶香香资源站",
     "api": "https://Naixxzy.com/api.php/provide/vod/",
-    "latency_ms": 12467
+    "latency_ms": 491
   },
   {
     "key": "apiyutu.com",
     "name": "玉兔",
     "api": "https://apiyutu.com/api.php/provide/vod/",
-    "latency_ms": 176
+    "latency_ms": 137
   },
   {
     "key": "aosikazy.com",
     "name": "奥斯卡资源",
     "api": "https://aosikazy.com/api.php/provide/vod/",
-    "latency_ms": 357
+    "latency_ms": 457
   },
   {
     "key": "dadiapi.com",
     "name": "大地",
     "api": "https://dadiapi.com/api.php/provide/vod/",
-    "latency_ms": 1063
+    "latency_ms": 948
   }
 ]
