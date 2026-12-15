@@ -1,170 +1,170 @@
 [
   {
-    "key": "api.zuidapi.com",
-    "name": "最大资源网",
-    "api": "https://api.zuidapi.com/api.php/provide/vod/",
-    "latency_ms": 89
+    "key": "api.guangsuapi.com",
+    "name": "光速资源站",
+    "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+    "latency_ms": 211
   },
   {
     "key": "www.hongniuzy2.com",
     "name": "红牛资源",
     "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-    "latency_ms": 130
-  },
-  {
-    "key": "api.guangsuapi.com",
-    "name": "光速资源站",
-    "api": "https://api.guangsuapi.com/api.php/provide/vod/",
-    "latency_ms": 143
-  },
-  {
-    "key": "api.wujinapi.me",
-    "name": "无尽资源网",
-    "api": "https://api.wujinapi.me/api.php/provide/vod/",
-    "latency_ms": 153
-  },
-  {
-    "key": "www.huyaapi.com",
-    "name": "虎牙资源",
-    "api": "https://www.huyaapi.com/api.php/provide/vod/",
-    "latency_ms": 161
-  },
-  {
-    "key": "jszyapi.com",
-    "name": "极速资源网",
-    "api": "https://jszyapi.com/api.php/provide/vod/",
-    "latency_ms": 197
-  },
-  {
-    "key": "cdn.dzzyapi.com",
-    "name": "大众",
-    "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
-    "latency_ms": 212
+    "latency_ms": 245
   },
   {
     "key": "ikunzyapi.com",
     "name": "ikun资源网",
     "api": "https://ikunzyapi.com/api.php/provide/vod/",
-    "latency_ms": 239
+    "latency_ms": 246
+  },
+  {
+    "key": "www.huyaapi.com",
+    "name": "虎牙资源",
+    "api": "https://www.huyaapi.com/api.php/provide/vod/",
+    "latency_ms": 266
   },
   {
     "key": "api.apibdzy.com",
     "name": "百度",
     "api": "https://api.apibdzy.com/api.php/provide/vod/",
-    "latency_ms": 243
-  },
-  {
-    "key": "tyyszyapi.com",
-    "name": "天涯影视资源网",
-    "api": "https://tyyszyapi.com/api.php/provide/vod/",
-    "latency_ms": 248
-  },
-  {
-    "key": "caiji.dyttzyapi.com",
-    "name": "电影天堂",
-    "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/",
-    "latency_ms": 259
+    "latency_ms": 274
   },
   {
     "key": "api.okzyw.net",
     "name": "OK资源",
     "api": "http://api.okzyw.net/api.php/provide/vod/",
-    "latency_ms": 294
+    "latency_ms": 277
+  },
+  {
+    "key": "cdn.dzzyapi.com",
+    "name": "大众",
+    "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
+    "latency_ms": 279
   },
   {
     "key": "cj.yayazy.net",
     "name": "鸭鸭（丫丫）资源网",
     "api": "https://cj.yayazy.net/api.php/provide/vod/",
-    "latency_ms": 304
+    "latency_ms": 300
   },
   {
     "key": "api.niuniuzy.me",
     "name": "牛牛资源网",
     "api": "https://api.niuniuzy.me/api.php/provide/vod/",
-    "latency_ms": 341
+    "latency_ms": 311
+  },
+  {
+    "key": "api.wujinapi.me",
+    "name": "无尽资源网",
+    "api": "https://api.wujinapi.me/api.php/provide/vod/",
+    "latency_ms": 316
+  },
+  {
+    "key": "api.zuidapi.com",
+    "name": "最大资源网",
+    "api": "https://api.zuidapi.com/api.php/provide/vod/",
+    "latency_ms": 325
   },
   {
     "key": "api.ukuapi88.com",
     "name": "uku资源",
     "api": "https://api.ukuapi88.com/api.php/provide/vod/",
-    "latency_ms": 347
-  },
-  {
-    "key": "www.mdzyapi.com",
-    "name": "魔都动漫资源",
-    "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-    "latency_ms": 481
-  },
-  {
-    "key": "bfzyapi.com",
-    "name": "暴风资源网",
-    "api": "https://bfzyapi.com/api.php/provide/vod/",
-    "latency_ms": 529
-  },
-  {
-    "key": "api.changzhang.tv",
-    "name": "厂长",
-    "api": "https://api.changzhang.tv/api.php/provide/vod/",
-    "latency_ms": 561
+    "latency_ms": 362
   },
   {
     "key": "hhzyapi.com",
     "name": "豪华资源网",
     "api": "https://hhzyapi.com/api.php/provide/vod/",
-    "latency_ms": 692
+    "latency_ms": 368
   },
   {
-    "key": "api.maoyanapi.top",
-    "name": "猫眼资源站",
-    "api": "https://api.maoyanapi.top/api.php/provide/vod/",
-    "latency_ms": 731
+    "key": "tyyszyapi.com",
+    "name": "天涯影视资源网",
+    "api": "https://tyyszyapi.com/api.php/provide/vod/",
+    "latency_ms": 370
+  },
+  {
+    "key": "caiji.dyttzyapi.com",
+    "name": "电影天堂",
+    "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/",
+    "latency_ms": 390
   },
   {
     "key": "caiji.xgzyapi.com",
     "name": "西瓜",
     "api": "https://caiji.xgzyapi.com/api.php/provide/vod/",
-    "latency_ms": 821
+    "latency_ms": 429
   },
   {
-    "key": "subocj.com",
-    "name": "速播资源",
-    "api": "https://subocj.com/api.php/provide/vod/",
-    "latency_ms": 902
+    "key": "jszyapi.com",
+    "name": "极速资源网",
+    "api": "https://jszyapi.com/api.php/provide/vod/",
+    "latency_ms": 455
   },
   {
-    "key": "cj.lziapi.com",
-    "name": "量子",
-    "api": "https://cj.lziapi.com/api.php/provide/vod/",
-    "latency_ms": 969
+    "key": "api.changzhang.tv",
+    "name": "厂长",
+    "api": "https://api.changzhang.tv/api.php/provide/vod/",
+    "latency_ms": 600
   },
   {
-    "key": "www.iqiyizyapi.com",
-    "name": "爱奇艺资源站",
-    "api": "https://www.iqiyizyapi.com/api.php/provide/vod/",
-    "latency_ms": 992
+    "key": "bfzyapi.com",
+    "name": "暴风资源网",
+    "api": "https://bfzyapi.com/api.php/provide/vod/",
+    "latency_ms": 600
   },
   {
-    "key": "api.ffzyapi.com",
-    "name": "非凡资源网",
-    "api": "http://api.ffzyapi.com/api.php/provide/vod/",
-    "latency_ms": 1002
+    "key": "api.maoyanapi.top",
+    "name": "猫眼资源站",
+    "api": "https://api.maoyanapi.top/api.php/provide/vod/",
+    "latency_ms": 739
+  },
+  {
+    "key": "www.mdzyapi.com",
+    "name": "魔都动漫资源",
+    "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+    "latency_ms": 826
   },
   {
     "key": "caiji.maotaizy.cc",
     "name": "影剧资源网",
     "api": "https://caiji.maotaizy.cc/api.php/provide/vod/",
-    "latency_ms": 1161
+    "latency_ms": 971
   },
   {
     "key": "caiji.jjzyapi.com",
     "name": "吉吉",
     "api": "http://caiji.jjzyapi.com/api.php/provide/vod/",
-    "latency_ms": 2225
+    "latency_ms": 1011
+  },
+  {
+    "key": "subocj.com",
+    "name": "速播资源",
+    "api": "https://subocj.com/api.php/provide/vod/",
+    "latency_ms": 1089
+  },
+  {
+    "key": "cj.lziapi.com",
+    "name": "量子",
+    "api": "https://cj.lziapi.com/api.php/provide/vod/",
+    "latency_ms": 1130
+  },
+  {
+    "key": "api.ffzyapi.com",
+    "name": "非凡资源网",
+    "api": "http://api.ffzyapi.com/api.php/provide/vod/",
+    "latency_ms": 1288
+  },
+  {
+    "key": "www.iqiyizyapi.com",
+    "name": "爱奇艺资源站",
+    "api": "https://www.iqiyizyapi.com/api.php/provide/vod/",
+    "latency_ms": 1452
   },
   {
     "key": "cj.rycjapi.com",
     "name": "如意资源网",
     "api": "https://cj.rycjapi.com/api.php/provide/vod/",
-    "latency_ms": 4183
+    "latency_ms": 1557
   }
 ]
